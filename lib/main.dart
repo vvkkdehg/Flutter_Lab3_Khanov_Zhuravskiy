@@ -4,7 +4,13 @@ void main() {
   runApp(
     MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: (Scaffold(body: GradientContainer())),
+      home: (Scaffold(
+        body: GradientContainer(
+          Colors.white,
+          Colors.blue,
+          Colors.red,
+        ),
+      )),
     ),
   );
 }
